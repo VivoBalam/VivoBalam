@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Especies | VivoBalam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../Estilos/styles.css">
+</head>
+<body>
+  <div class="outer-canvas">
+    <main class="wireframe-page">
+
+      <header class="top-bar">
+        <div class="brand-logo">Vivo Balam</div>
+        <nav class="main-nav">
+          <a href="../index.html">Inicio</a>
+          <a href="Paginas/especies.html">Especies</a>
+          <a href="Paginas/habitats.html">Hábitats</a>
+          <a href="conservacion.html">Conservación</a>
+        </nav>
+        <div class="uvm-badge">UVM</div>
+      </header>
+
+      <section class="search-section">
+        <h1>ESPECIES DE MÉXICO</h1>
+        <p class="info-desc">Clasificación general de la fauna mexicana por grupo.</p>
+        <div class="filter-pills" id="subpageFilters">
+          <button type="button" class="pill active" data-group="todas">Todas</button>
+          <button type="button" class="pill" data-group="marinas">Marinas</button>
+          <button type="button" class="pill" data-group="aereas">Aéreas</button>
+          <button type="button" class="pill" data-group="terrestres">Terrestres</button>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <h2>Grupos de especies</h2>
+        <div class="featured-grid">
+          <article class="animal-card" data-group="marinas">
+            <h3>MARINAS</h3>
+            <div class="card-img-box"><span>Vaquita / Tortuga</span></div>
+            <div class="card-lines">
+              <p>Especies adaptadas a mares, golfos y arrecifes.</p>
+            </div>
+            <button type="button" class="btn-card">Ver marinas</button>
+          </article>
+
+          <article class="animal-card" data-group="aereas">
+            <h3>AÉREAS</h3>
+            <div class="card-img-box"><span>Guacamaya / Colibrí</span></div>
+            <div class="card-lines">
+              <p>Aves y especies voladoras endémicas y migratorias.</p>
+            </div>
+            <button type="button" class="btn-card">Ver aéreas</button>
+          </article>
+
+          <article class="animal-card" data-group="terrestres">
+            <h3>TERRESTRES</h3>
+            <div class="card-img-box"><span>Jaguar / Cacomixtle</span></div>
+            <div class="card-lines">
+              <p>Mamíferos, reptiles y anfibios en tierra firme.</p>
+            </div>
+            <button type="button" class="btn-card">Ver terrestres</button>
+          </article>
+
+          <article class="animal-card" data-group="terrestres">
+            <h3>ANFIBIOS Y REPTILES</h3>
+            <div class="card-img-box"><span>Axolote / Iguana</span></div>
+            <div class="card-lines">
+              <p>Alta diversidad de especies con ciclos sensibles.</p>
+            </div>
+            <button type="button" class="btn-card">Ver ficha</button>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-col">
+          <strong>VivoBalam</strong>
+          <span>Proyecto Académico · UVM</span>
+        </div>
+        <div class="footer-links">
+             <a href="Paginas/contacto.html">Contacto</a>
+          <a href="../index.html#sugerir">Redes Sociales</a>
+          <a href="Paginas/aviso-privacidad.html">Aviso de Privacidad</a>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+  <script src="../js/script.js"></script>
+</body>
+</html>
